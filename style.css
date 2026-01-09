@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  transition: background-image 1s ease-in-out;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.todo-container{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.25); /* Transparent white */
+    backdrop-filter: blur(10px); /* peeche ki image thodi blur hogi */
+    -webkit-backdrop-filter: blur(10px); /* Safari support */
+    border-radius: 20px;
+    width: 23em;
+    padding: 1.5em;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2); /* thodi shadow */
+    border: 1px solid rgba(255,255,255,0.18); /* soft border */
+}
+
+h1{
+    color: #ffffff; /* clean, readable on transparent bg */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5); /* thoda depth */
+    font-weight: bolder;
+}
+
+input{
+    width: 18em;
+    height: 3.3em;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    justify-content: center;
+    align-items: center;
+    padding-left: 10px;
+}
+
+button{
+    width: 4em;
+    height: 3.3em;
+    border: none;
+    border-radius: 8px;
+    background: rgb(127, 31, 216);
+    color: white;
+}
+
+ul{
+    list-style: none;
+    margin-top: 20px;
+    padding: 10px;
+    max-height: 180px;   /* jitni height chaho */
+    overflow-y: auto;    /* scroll enable */
+}
+
+li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    background: rgb(183, 250, 250);
+    font-weight: bold;
+}
+
+li span{
+    float: 1;
+}
+
+.action button{
+    margin-left: 8px;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    height: 28px;
+}
+
+.ed{
+    background: #38a169;
+    color: white;
+}
+
+.de{
+    background: #e53e3e;
+    color: white;
+}
+
+
+/* ===== Responsive Mobile ===== */
+@media (max-width: 600px){
+    h2{
+        font-size: 1.3rem;
+    }
+
+    .input-todo{
+        flex-direction: column;
+    }
+
+    input{
+        width: 100%;
+    }
+
+    button{
+        width: 100%;
+    }
+
+    li{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .action{
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+    }
+}
